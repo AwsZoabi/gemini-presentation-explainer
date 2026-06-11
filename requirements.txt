@@ -1,0 +1,3 @@
+python-pptx
+google-generativeai
+pytest
