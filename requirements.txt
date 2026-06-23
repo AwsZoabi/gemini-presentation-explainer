@@ -1,3 +1,6 @@
 python-pptx
 google-generativeai
 pytest
+flask
+requests
+sqlalchemy

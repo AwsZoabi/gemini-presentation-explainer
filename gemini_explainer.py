@@ -111,7 +111,9 @@ async def explain_presentation(pptx_path, timeout=30):
         raise ValueError("GEMINI_API_KEY environment variable is not set.")
 
     genai.configure(api_key=api_key)
-    model = genai.GenerativeModel("gemini-pro")
+
+    # Updated model name. The old "gemini-2.5-flash" model is not available for your API.
+    model = genai.GenerativeModel("gemini-2.5-flash")
 
     slides = extract_text_from_pptx(pptx_path)
 
